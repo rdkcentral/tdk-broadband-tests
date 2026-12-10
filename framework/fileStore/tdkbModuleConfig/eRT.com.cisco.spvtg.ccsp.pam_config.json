@@ -4059,7 +4059,8 @@
         "persistentSet": [""],
         "defaultValue": [""],
         "expectedValues": [""],
-        "flags": [""]
+        "flags": [""],
+	"ifTestTable": "False"
     },
     "Device.X_CISCO_COM_DeviceControl.WebAccessLevel.HomeUser_Lan_Level": {
         "type": ["int"],
