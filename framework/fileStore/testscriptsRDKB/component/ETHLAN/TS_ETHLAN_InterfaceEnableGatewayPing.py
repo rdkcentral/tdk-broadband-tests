@@ -112,6 +112,7 @@ if "SUCCESS" in loadmodulestatus.upper() and "SUCCESS" in loadmodulestatus1.uppe
                         else:
                             print("\n%s is false, set it to true" %paramName_enable)
                             tdkTestObj = tr181obj.createTestStep('TDKB_TR181Stub_Set')
+                            revert_flag = 1
                             actualresult, details = setTR181Value(tdkTestObj, paramName_enable, "true", "boolean")
 
                             if expectedresult in actualresult and details != "":
