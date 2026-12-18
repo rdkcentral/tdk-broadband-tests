@@ -4389,7 +4389,8 @@
     "Device.X_CISCO_COM_DeviceControl.LanManagementEntryNumberOfEntries": {
         "LanManagementEntryNumberOfEntries": "",
         "table": "writableTable",
-        "flags": [""]
+        "flags": [""],
+	"ifTestTable": "False"
     },
     "Device.X_CISCO_COM_DeviceControl.LanManagementEntry.{i}.LanMode": {
         "type": ["string"],
